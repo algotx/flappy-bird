@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird - Deluxe Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="startScreen" class="screen">
+            <h1 class="title">Flappy Bird</h1>
+            <p class="subtitle">Deluxe Edition</p>
+            <button id="startBtn" class="btn">Start Game</button>
+            <p class="instructions">Press SPACE or Click to Flap</p>
+        </div>
+        <div id="gameOverScreen" class="screen hidden">
+            <h2 class="game-over-title">Game Over!</h2>
+            <p class="score-display">Score: <span id="finalScore">0</span></p>
+            <p class="best-score">Best: <span id="bestScore">0</span></p>
+            <button id="restartBtn" class="btn">Play Again</button>
+        </div>
+        <div id="hud" class="hidden">
+            <div class="score">Score: <span id="currentScore">0</span></div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
